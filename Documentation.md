@@ -71,3 +71,5 @@ It takes the top three stack items (all numbers). If the top item is truthy, the
 ಠ益ಠ
 ```
 Go try it yourself.
+
+Oh yeah, if you successfully incorporate this operator seamlessly into your code at a code-golfing challenge, then you automatically get -100000 bytes as your score. Enjoy!
