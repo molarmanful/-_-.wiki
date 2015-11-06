@@ -55,6 +55,7 @@ There's also the random operator (`ಠ@ಠ`), which randomly choose 0 or 1 and p
 ಠ)ಠ #take the top stack item and move it to the bottom
 ಠ^ಠ #split top stack item along chars after ^ and push results to the stack
 ಠ!ಠ #join the entire stack with chars after ! and push result to the stack
+ಠ'ಠ #push the stack's length to the stack
 ```
 #Conditional Statements
 ```
