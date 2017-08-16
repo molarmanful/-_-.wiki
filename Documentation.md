@@ -13,9 +13,9 @@ In addition to having a stack, ಠ_ಠ has a feature to jump to lines. This is d
 
 NOTE: there are no comments allowed - if you want to run this program properly, delete the comments!
 
-Here are all reserved chars: ```ಠ+-*/%_|$~`"()=>?@^!```. Anything inside ಠ's that is not reserved will be evaluated as a number (if possible), or a string.
+Here are all reserved chars: `ಠ+-*/%_|$~`"()=>?@^!`. Anything inside ಠ's that is not reserved will be evaluated as a number (if possible), or a string.
 
-#I/O
+# I/O
 
     ಠ_ಠ #push input items (separated by newlines) to the stack
 
